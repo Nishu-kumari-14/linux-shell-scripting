@@ -1,0 +1,100 @@
+Hostname: NISHU-KUSHWAHA
+Date and time: Thu Nov 26 03:43:55 UTC 2026
+Logged in user: nishu-kushwaha
+
+Disk usage of /:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  2.2G  954G   1% /
+
+Memory usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       649Mi       6.6Gi       3.0Mi       481Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 5 processes by memory:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         194  0.0  0.2 107028 22564 ?        Ssl  03:37   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         160  0.0  0.2 1756096 16128 ?       Ssl  03:37   0:00 /usr/libexec/wsl-pro-service -vv
+root          51  0.0  0.2  66836 15892 ?        S<s  03:37   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21532 12704 ?        Ss   03:37   0:00 /sbin/init
+systemd+     136  0.0  0.1  21456 11704 ?        Ss   03:37   0:00 /usr/lib/systemd/systemd-resolved
+Hostname: NISHU-KUSHWAHA
+Date and time: Thu Nov 26 04:09:51 UTC 2026
+Logged in user: nishu-kushwaha
+
+Disk usage of /:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  2.2G  954G   1% /
+
+Memory usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       663Mi       6.7Gi       3.1Mi       302Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 5 processes by memory:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         194  0.0  0.2 107028 22564 ?        Ssl  03:34   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         160  0.0  0.2 1756096 16128 ?       Ssl  03:34   0:00 /usr/libexec/wsl-pro-service -vv
+root          51  0.0  0.2  66836 15952 ?        S<s  03:34   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21820 12980 ?        Ss   03:34   0:00 /sbin/init
+systemd+     136  0.0  0.1  21456 11704 ?        Ss   03:34   0:00 /usr/lib/systemd/systemd-resolved
+Hostname: NISHU-KUSHWAHA
+Date and time: Thu Nov 26 04:15:01 UTC 2026
+Logged in user: nishu-kushwaha
+
+Disk usage of /:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  2.2G  954G   1% /
+
+Memory usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       713Mi       6.3Gi       3.1Mi       674Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 5 processes by memory:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        1600 90.7  1.5 352348 117980 ?       RNl  04:14   0:17 /usr/bin/python3 /usr/bin/unattended-upgrade --download-only
+root         194  0.0  0.2 107028 22564 ?        Ssl  03:34   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1505  0.0  0.2 370084 20572 ?        Ssl  04:14   0:00 /usr/libexec/packagekitd
+root         160  0.0  0.2 1756096 16128 ?       Ssl  03:34   0:00 /usr/libexec/wsl-pro-service -vv
+root          51  0.0  0.2  66836 15952 ?        S<s  03:34   0:00 /usr/lib/systemd/systemd-journald
+Hostname: NISHU-KUSHWAHA
+Date and time: Thu Nov 26 04:16:02 UTC 2026
+Logged in user: nishu-kushwaha
+
+Disk usage of /:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  2.2G  954G   1% /
+
+Memory usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       709Mi       6.8Gi       3.1Mi       241Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 5 processes by memory:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        1600 90.7  1.5 352348 118164 ?       Rl   04:14   1:17 /usr/bin/python3 /usr/bin/unattended-upgrade --download-only
+root         194  0.0  0.2 107028 22564 ?        Ssl  03:34   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1505  0.0  0.2 370084 20572 ?        Ssl  04:14   0:00 /usr/libexec/packagekitd
+root         160  0.0  0.2 1756096 16128 ?       Ssl  03:34   0:00 /usr/libexec/wsl-pro-service -vv
+root          51  0.0  0.2  66836 15936 ?        S<s  03:34   0:00 /usr/lib/systemd/systemd-journald
+Hostname: NISHU-KUSHWAHA
+Date and time: Thu Nov 26 04:17:01 UTC 2026
+Logged in user: nishu-kushwaha
+
+Disk usage of /:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  2.3G  954G   1% /
+
+Memory usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       722Mi       6.6Gi       3.1Mi       400Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 5 processes by memory:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        1600 72.6  1.6 360808 125280 ?       Sl   04:14   1:50 /usr/bin/python3 /usr/bin/unattended-upgrade --download-only
+root         194  0.0  0.2 107028 22564 ?        Ssl  03:34   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1505  0.0  0.2 370084 20572 ?        Ssl  04:14   0:00 /usr/libexec/packagekitd
+root         160  0.0  0.2 1756096 16128 ?       Ssl  03:34   0:00 /usr/libexec/wsl-pro-service -vv
+root          51  0.0  0.2  66836 15940 ?        S<s  03:34   0:00 /usr/lib/systemd/systemd-journald
